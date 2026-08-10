@@ -28,7 +28,7 @@ jobs:
       - name: Upload pages artifact
         uses: actions/upload-pages-artifact@v1
         with:
-          path: './' # change if your HTML lives in a subfolder (e.g., 'docs')
+          path: 'free-flux' # change if your HTML lives in a subfolder (e.g., 'docs')
 
       - name: Deploy to GitHub Pages
         uses: actions/deploy-pages@v1
